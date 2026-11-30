@@ -1,6 +1,6 @@
 cask "nuvio" do
-  version "0.1.39-alpha"
-  sha256 "a0d5e03d99b986eaa6fe2c8b195654d52ace592f0ff10e56eeedde11e986a377"
+  version "0.1.40-alpha"
+  sha256 "d0908813bea8fd1860865760428dbc8b7c88acb1e4636a7322f08f48fe3764e0"
 
   url "https://github.com/NuvioMedia/NuvioDesktop/releases/download/#{version}/Nuvio-macOS-arm64-#{version}.dmg"
 
